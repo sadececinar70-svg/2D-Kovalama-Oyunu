@@ -1,0 +1,33 @@
+html, body {
+    margin:0; padding:0; overflow:hidden;
+    background:#111; font-family: Arial, sans-serif;
+}
+canvas {
+    display:block; margin:0 auto; background:#222;
+}
+#scoreboard {
+    position:absolute; top:10px; left:10px;
+    color:white; font-size:22px;
+}
+#level {
+    position:absolute; top:40px; left:10px;
+    color:white; font-size:18px;
+}
+
+/* Joystick */
+#joystick-base {
+    position:absolute;
+    width:140px; height:140px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+    bottom:40px; left:40px;
+    touch-action:none;
+}
+#joystick-stick {
+    position:absolute;
+    width:70px; height:70px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.35);
+    left:35px; top:35px;
+    touch-action:none;
+}
